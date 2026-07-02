@@ -17,7 +17,7 @@ const beVietnam = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://chanhie.vn"),
+  metadataBase: new URL("https://chanhie-ban-bong.vercel.app"),
   title: {
     default: "Chanhie – Chanhie bán bông | Hoa dâu, hoa trái cây Thủ Đức",
     template: "%s | Chanhie bán bông",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "vi_VN",
-    url: "https://chanhie.vn",
+    url: "https://chanhie-ban-bong.vercel.app",
     siteName: "Chanhie – Chanhie bán bông",
     title: "Chanhie – Hoa dâu, hoa trái cây handmade tại Thủ Đức",
     description:
@@ -69,8 +69,8 @@ const jsonLd = {
   name: "Chanhie – Chanhie bán bông",
   description:
     "Shop hoa dâu, hoa nho, hoa trái cây và hoa tươi handmade, mix theo yêu cầu tại Thủ Đức, TP. Hồ Chí Minh.",
-  image: "https://chanhie.vn/images/hoa-dau-lon.jpg",
-  logo: "https://chanhie.vn/images/logo.jpeg",
+  image: "https://chanhie-ban-bong.vercel.app/images/hoa-dau-lon.jpg",
+  logo: "https://chanhie-ban-bong.vercel.app/images/logo.jpeg",
   telephone: "+84392874104",
   address: {
     "@type": "PostalAddress",
